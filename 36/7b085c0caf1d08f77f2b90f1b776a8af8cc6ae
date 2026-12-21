@@ -1,0 +1,19 @@
+packages/natives/CHANGELOG.md
+  h_2a423d2169049d 7
+crates/shell/src/shell/tests/session.rs
+  h_2a423d2169049d 1767-1777,1779,1784,1786,1788-1790
+  h_2a423d2169049d 1778,1780-1783,1785,1787
+crates/shell/src/minimizer/engine.rs
+  h_2a423d2169049d 197-199,215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "367b085c0caf1d08f77f2b90f1b776a8af8cc6ae",
+  "prompts": {},
+  "humans": {
+    "h_2a423d2169049d": {
+      "author": "deepanshu sharma <deepanshu1115@gmail.com>"
+    }
+  }
+}
